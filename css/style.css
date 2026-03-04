@@ -1,0 +1,671 @@
+/* =========================================================
+   🎨 DESIGN TOKENS
+========================================================= */
+:root{
+    --green-dark: #173d33;
+    --green-medium: #1f5c4f;
+    --green-primary: #2e7d6b;
+    --green-light: #e6f2ee;
+
+    --bg-main: #e9e5df;
+
+    --text-dark: #2c3e35;
+    --text-muted: #7a8f85;
+
+    --white: #ffffff;
+    --shadow-sm: 0 4px 12px rgba(0,0,0,0.05);
+    --shadow-md: 0 6px 18px rgba(0,0,0,0.06);
+    --shadow-lg: 0 10px 25px rgba(0,0,0,0.15);
+
+    --radius-lg: 20px;
+    --radius-md: 14px;
+    --radius-sm: 10px;
+}
+
+/* =========================================================
+   🔄 RESET
+========================================================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Inter, Arial, sans-serif;
+}
+
+/* =========================================================
+   🧱 LAYOUT
+========================================================= */
+body{
+    display:flex;
+    min-height:100vh;
+    background:var(--bg-main);
+}
+
+.main{
+    flex:1;
+    padding:50px 70px;
+}
+
+.page-container{
+    max-width:1200px;
+}
+
+/* =========================================================
+   📚 SIDEBAR
+========================================================= */
+.sidebar{
+    width:300px;
+    background:linear-gradient(180deg, var(--green-dark), #0f2e27);
+    color:#cfe5dc;
+    padding:30px 20px;
+}
+
+.sidebar-header{
+    margin-bottom:26px;
+}
+
+.sidebar-logo{
+    width:100%;
+    max-width:240px;
+    height:auto;
+    display:block;
+}
+
+.nav a{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:12px 16px;
+    margin-bottom:8px;
+    border-radius:12px;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    color:#cfe5dc;
+    transition:.2s;
+}
+
+.nav-icon{
+    width:18px;
+    height:18px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    opacity:.95;
+}
+
+.nav-icon svg{
+    width:18px;
+    height:18px;
+}
+
+.nav a:hover{
+    background:rgba(255,255,255,0.08);
+    color:var(--white);
+}
+
+.nav a.active{
+    background:var(--green-primary);
+    color:var(--white);
+}
+
+/* =========================================================
+   📝 HEADERS
+========================================================= */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+h1{
+    font-size:34px;
+    color:var(--text-dark);
+}
+
+.subtitle{
+    margin-top:6px;
+    color:var(--text-muted);
+}
+
+/* =========================================================
+   🔘 BOTÕES
+========================================================= */
+.btn-primary{
+    background:var(--green-primary);
+    color:var(--white);
+    border:none;
+    padding:14px 22px;
+    border-radius:20px;
+    font-size:14px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    transition:.2s;
+}
+
+.btn-primary:hover{
+    background:var(--green-medium);
+}
+
+.btn-secondary{
+    background:#eee;
+    border:none;
+    padding:10px 16px;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.btn-action{
+    padding:8px 14px;
+    border-radius:12px;
+    border:1px solid var(--green-primary);
+    background:transparent;
+    color:var(--green-primary);
+    font-size:13px;
+    font-weight:500;
+    cursor:pointer;
+    transition:all .2s ease;
+}
+
+.btn-action:hover{
+    background:var(--green-primary);
+    color:var(--white);
+    box-shadow:0 4px 10px rgba(46,125,107,0.25);
+}
+
+.btn-action:active{
+    transform:scale(.97);
+}
+
+/* =========================================================
+   🔍 SEARCH
+========================================================= */
+.search-box{
+    margin-top:30px;
+    background:var(--white);
+    padding:16px 20px;
+    border-radius:var(--radius-lg);
+    box-shadow:var(--shadow-sm);
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    font-size:14px;
+}
+
+.status-filters{
+    margin-top:12px;
+    display:flex;
+    gap:8px;
+}
+
+.btn-filter{
+    border:1px solid #cfd8d4;
+    background:var(--white);
+    color:var(--text-muted);
+    padding:6px 12px;
+    border-radius:999px;
+    font-size:12px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.btn-filter:hover{
+    border-color:var(--green-primary);
+    color:var(--green-primary);
+}
+
+.btn-filter.active{
+    background:var(--green-primary);
+    border-color:var(--green-primary);
+    color:var(--white);
+}
+
+/* =========================================================
+   📊 TABLE
+========================================================= */
+.table-card{
+    margin-top:25px;
+    background:var(--white);
+    border-radius:var(--radius-lg);
+    box-shadow:var(--shadow-md);
+    overflow:hidden;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:var(--green-light);
+    font-size:13px;
+    color:var(--green-medium);
+    text-transform:uppercase;
+    letter-spacing:.5px;
+}
+
+th, td{
+    padding:18px;
+    text-align:left;
+}
+
+tbody tr{
+    transition:.15s;
+}
+
+tbody tr:hover{
+    background:#f8faf9;
+}
+
+/* =========================================================
+   📭 EMPTY STATE
+========================================================= */
+.empty-state{
+    text-align:center;
+    padding:90px 20px;
+    color:#9aa7a2;
+}
+
+.empty-icon{
+    font-size:42px;
+    margin-bottom:15px;
+    opacity:.4;
+}
+
+.empty-icon svg{
+    width:36px;
+    height:36px;
+    stroke:currentColor;
+}
+
+/* =========================================================
+   📅 AGENDA
+========================================================= */
+.agenda-grid{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+.agenda-card,
+.consultas-card{
+    background:var(--white);
+    border-radius:var(--radius-lg);
+    padding:30px;
+    box-shadow:var(--shadow-md);
+}
+
+/* -------- Calendar Header -------- */
+.calendar-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.calendar-header h3{
+    font-size:20px;
+    color:var(--text-dark);
+}
+
+.calendar-nav{
+    display:flex;
+    gap:8px;
+}
+
+.calendar-btn{
+    width:36px;
+    height:36px;
+    border-radius:var(--radius-sm);
+    border:1px solid #e0e0e0;
+    background:var(--white);
+    cursor:pointer;
+    font-size:18px;
+    transition:.2s;
+}
+
+.calendar-btn:hover{
+    background:#e7f3ef;
+}
+
+/* -------- Week Days -------- */
+.calendar-week{
+    display:grid;
+    grid-template-columns:repeat(7, 1fr);
+    margin-bottom:15px;
+    font-size:12px;
+    font-weight:600;
+    color:var(--text-muted);
+}
+
+.calendar-week span{
+    text-align:center;
+}
+
+/* -------- Calendar Days -------- */
+.calendar-days{
+    display:grid;
+    grid-template-columns:repeat(7, 1fr);
+    gap:10px;
+}
+
+.calendar-day{
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:var(--radius-md);
+    cursor:pointer;
+    font-size:14px;
+    transition:.2s;
+}
+
+.calendar-day:hover{
+    background:#e7f3ef;
+}
+
+.calendar-day.active-day{
+    background:var(--green-primary);
+    color:var(--white);
+    font-weight:600;
+}
+
+.calendar-day.selected-day{
+    background:#cde8df;
+    font-weight:600;
+}
+
+.calendar-day.active-day.selected-day{
+    background:var(--green-primary);
+    color:var(--white);
+}
+
+.calendar-day.has-consulta{
+    position:relative;
+}
+
+.calendar-day.has-consulta::after{
+    content:"";
+    position:absolute;
+    bottom:7px;
+    left:50%;
+    transform:translateX(-50%);
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:var(--green-primary);
+}
+
+/* -------- Consultas -------- */
+.consultas-card h3{
+    font-size:18px;
+    margin-bottom:25px;
+    color:var(--text-dark);
+}
+
+.consultas-card .empty-state{
+    margin-top:0;
+    padding:0;
+    color:#94a39d;
+    text-align:left;
+}
+
+.consultas-card .empty-icon{
+    font-size:28px;
+    margin-bottom:10px;
+    opacity:.5;
+}
+
+.consultas-list{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.consulta-item{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    padding:12px 14px;
+    border:1px solid #e3ebe7;
+    border-radius:12px;
+    background:#f7fbf9;
+}
+
+.consulta-main{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.consulta-time{
+    min-width:52px;
+    font-weight:700;
+    color:var(--green-medium);
+}
+
+.consulta-paciente{
+    color:var(--text-dark);
+    font-weight:500;
+}
+
+.consulta-actions{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+.btn-consulta-action{
+    border:1px solid #c9d8d2;
+    background:var(--white);
+    color:#47675d;
+    border-radius:10px;
+    padding:5px 10px;
+    font-size:12px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.btn-consulta-action:hover{
+    border-color:var(--green-primary);
+    color:var(--green-primary);
+}
+
+.btn-consulta-action.danger{
+    color:#9f3d3d;
+    border-color:#e4c7c7;
+}
+
+.btn-consulta-action.danger:hover{
+    color:#b12f2f;
+    border-color:#b12f2f;
+}
+
+/* =========================================================
+   🪟 MODAL PACIENTE
+========================================================= */
+.modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.4);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:999;
+}
+
+.modal{
+    background:var(--white);
+    padding:30px;
+    border-radius:var(--radius-lg);
+    width:400px;
+    box-shadow:var(--shadow-lg);
+}
+
+.modal h2{
+    margin-bottom:20px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:15px;
+}
+
+.form-group input{
+    padding:10px;
+    border-radius:var(--radius-sm);
+    border:1px solid #ddd;
+}
+
+.form-group select{
+    padding:10px;
+    border-radius:var(--radius-sm);
+    border:1px solid #ddd;
+    background:var(--white);
+}
+
+.form-actions{
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+    margin-top:20px;
+}
+
+/* =========================================================
+   ⚙️ CONFIGURAÇÕES
+========================================================= */
+.config-page{
+    max-width:1060px;
+}
+
+.config-header{
+    margin-bottom:22px;
+}
+
+.config-card{
+    background:var(--white);
+    border-radius:14px;
+    border:1px solid #d9d9d6;
+    box-shadow:var(--shadow-sm);
+    padding:18px 18px 10px 18px;
+    margin-bottom:14px;
+}
+
+.config-card-title{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    margin-bottom:14px;
+}
+
+.config-card-title h3{
+    color:var(--text-dark);
+    font-size:21px;
+}
+
+.config-card-title small{
+    color:var(--text-muted);
+}
+
+.config-icon{
+    width:28px;
+    height:28px;
+    border-radius:50%;
+    background:#e8f2ee;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--green-medium);
+}
+
+.config-icon svg{
+    width:16px;
+    height:16px;
+}
+
+.config-grid{
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:12px;
+}
+
+.config-grid .form-group{
+    margin-bottom:8px;
+}
+
+.config-grid .form-group label{
+    font-size:11px;
+    letter-spacing:.4px;
+    text-transform:uppercase;
+    color:#6f827a;
+    margin-bottom:5px;
+    font-weight:600;
+}
+
+.config-grid .form-group input{
+    height:36px;
+    padding:8px 10px;
+}
+
+.config-actions{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:12px;
+    margin-top:6px;
+}
+
+.config-status-msg{
+    font-size:13px;
+    min-height:18px;
+}
+
+.config-status-msg.ok{
+    color:#2d7d53;
+}
+
+.config-status-msg.erro{
+    color:#ba3b3b;
+}
+
+@media (max-width: 980px){
+    .main{
+        padding:28px 20px;
+    }
+
+    .sidebar{
+        width:220px;
+    }
+
+    .config-grid{
+        grid-template-columns:repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px){
+    body{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+    .config-grid{
+        grid-template-columns:1fr;
+    }
+
+    .config-actions{
+        justify-content:space-between;
+    }
+}
