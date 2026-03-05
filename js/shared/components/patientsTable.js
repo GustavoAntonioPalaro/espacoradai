@@ -1,6 +1,6 @@
-function renderPatientsTable(pacientes = []) {
-    if (pacientes.length === 0) {
-        return `
+export function renderPatientsTable(pacientes = []) {
+  if (pacientes.length === 0) {
+    return `
       <div class="empty-state">
         <div class="empty-icon">
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -11,18 +11,18 @@ function renderPatientsTable(pacientes = []) {
         <small>Clique em "Novo Paciente" para iniciar o cadastro.</small>
       </div>
     `;
-    }
+  }
 
-    return `
+  return `
     <table>
       <thead>
         <tr>
           <th>NOME</th>
           <th>DATA NASC.</th>
-          <th>RESPONSÁVEL</th>
-          <th>CONVÊNIO</th>
+          <th>RESPONSAVEL</th>
+          <th>CONVENIO</th>
           <th>STATUS</th>
-          <th>AÇÕES</th>
+          <th>ACOES</th>
         </tr>
       </thead>
       <tbody>

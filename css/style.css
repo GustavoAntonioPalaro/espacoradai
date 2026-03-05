@@ -2,15 +2,15 @@
    🎨 DESIGN TOKENS
 ========================================================= */
 :root{
-    --green-dark: #173d33;
-    --green-medium: #1f5c4f;
-    --green-primary: #2e7d6b;
-    --green-light: #e6f2ee;
+    --green-dark: #123636;
+    --green-medium: #185050;
+    --green-primary: #1c4a4a;
+    --green-light: #e2efef;
 
-    --bg-main: #e9e5df;
+    --bg-main: #e8eeed;
 
-    --text-dark: #2c3e35;
-    --text-muted: #7a8f85;
+    --text-dark: #163939;
+    --text-muted: #607a7a;
 
     --white: #ffffff;
     --shadow-sm: 0 4px 12px rgba(0,0,0,0.05);
@@ -55,7 +55,7 @@ body{
 ========================================================= */
 .sidebar{
     width:300px;
-    background:linear-gradient(180deg, var(--green-dark), #0f2e27);
+    background:linear-gradient(180deg, var(--green-dark), #0d2a2a);
     color:#cfe5dc;
     padding:30px 20px;
 }
@@ -172,7 +172,7 @@ h1{
 .btn-action:hover{
     background:var(--green-primary);
     color:var(--white);
-    box-shadow:0 4px 10px rgba(46,125,107,0.25);
+    box-shadow:0 4px 10px rgba(28,74,74,0.25);
 }
 
 .btn-action:active{
@@ -204,7 +204,7 @@ h1{
 }
 
 .btn-filter{
-    border:1px solid #cfd8d4;
+    border:1px solid #c7d6d6;
     background:var(--white);
     color:var(--text-muted);
     padding:6px 12px;
@@ -332,7 +332,7 @@ tbody tr:hover{
 }
 
 .calendar-btn:hover{
-    background:#e7f3ef;
+    background:#e2efef;
 }
 
 /* -------- Week Days -------- */
@@ -368,7 +368,7 @@ tbody tr:hover{
 }
 
 .calendar-day:hover{
-    background:#e7f3ef;
+    background:#e2efef;
 }
 
 .calendar-day.active-day{
@@ -378,7 +378,7 @@ tbody tr:hover{
 }
 
 .calendar-day.selected-day{
-    background:#cde8df;
+    background:#c9e1e1;
     font-weight:600;
 }
 
@@ -413,7 +413,7 @@ tbody tr:hover{
 .consultas-card .empty-state{
     margin-top:0;
     padding:0;
-    color:#94a39d;
+    color:#859898;
     text-align:left;
 }
 
@@ -435,9 +435,9 @@ tbody tr:hover{
     justify-content:space-between;
     gap:14px;
     padding:12px 14px;
-    border:1px solid #e3ebe7;
+    border:1px solid #d9e5e5;
     border-radius:12px;
-    background:#f7fbf9;
+    background:#f4f9f9;
 }
 
 .consulta-main{
@@ -464,9 +464,9 @@ tbody tr:hover{
 }
 
 .btn-consulta-action{
-    border:1px solid #c9d8d2;
+    border:1px solid #c2d4d4;
     background:var(--white);
-    color:#47675d;
+    color:#3f5f5f;
     border-radius:10px;
     padding:5px 10px;
     font-size:12px;
@@ -555,7 +555,7 @@ tbody tr:hover{
 .config-card{
     background:var(--white);
     border-radius:14px;
-    border:1px solid #d9d9d6;
+    border:1px solid #d2dbdb;
     box-shadow:var(--shadow-sm);
     padding:18px 18px 10px 18px;
     margin-bottom:14px;
@@ -581,7 +581,7 @@ tbody tr:hover{
     width:28px;
     height:28px;
     border-radius:50%;
-    background:#e8f2ee;
+    background:#e2efef;
     display:flex;
     align-items:center;
     justify-content:center;
@@ -607,7 +607,7 @@ tbody tr:hover{
     font-size:11px;
     letter-spacing:.4px;
     text-transform:uppercase;
-    color:#6f827a;
+    color:#5f7676;
     margin-bottom:5px;
     font-weight:600;
 }
